@@ -1,0 +1,396 @@
+
+/* GLOBAL STYLES */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  background: #080d1a;
+  color: #ffffff;
+  line-height: 1.6;
+}
+
+a {
+  text-decoration: none;
+}
+
+/* NAVIGATION */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 22px 8%;
+  background: #0c1425;
+  border-bottom: 1px solid #1d2b43;
+}
+
+.navbar h2 {
+  font-size: 26px;
+}
+
+.navbar h2 span,
+.hero h1 span {
+  color: #8b7cff;
+}
+
+.nav-links {
+  display: flex;
+  gap: 30px;
+}
+
+.nav-links a {
+  color: #c5ccda;
+  font-size: 14px;
+}
+
+.nav-links a:hover {
+  color: #9d91ff;
+}
+
+.nav-button,
+.hero-button,
+.assistant button {
+  background: #7563f5;
+  color: white;
+  padding: 12px 22px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.nav-button:hover,
+.hero-button:hover,
+.assistant button:hover {
+  background: #5945dc;
+}
+
+/* HERO SECTION */
+.hero {
+  text-align: center;
+  padding: 110px 20px;
+  background: radial-gradient(
+    circle at top,
+    #1c2450,
+    #080d1a 65%
+  );
+}
+
+.tagline {
+  color: #9d91ff;
+  font-size: 12px;
+  font-weight: bold;
+  letter-spacing: 2px;
+  margin-bottom: 18px;
+}
+
+.hero h1 {
+  font-size: clamp(36px, 6vw, 62px);
+  line-height: 1.2;
+  margin-bottom: 25px;
+}
+
+.hero > p:not(.tagline) {
+  color: #aeb8cc;
+  max-width: 620px;
+  margin: 0 auto 32px;
+}
+
+.hero-button {
+  display: inline-block;
+}
+
+/* AI ASSISTANT */
+.assistant {
+  max-width: 750px;
+  margin: 70px auto;
+  padding: 40px;
+  background: #111c31;
+  border: 1px solid #273552;
+  border-radius: 16px;
+  text-align: center;
+}
+
+.assistant h2,
+.features h2 {
+  font-size: 30px;
+  margin-bottom: 25px;
+}
+
+.assistant textarea {
+  width: 100%;
+  height: 130px;
+  padding: 18px;
+  background: #080d1a;
+  border: 1px solid #34415b;
+  border-radius: 9px;
+  color: white;
+  resize: vertical;
+  font-size: 15px;
+  margin-bottom: 15px;
+}
+
+.assistant select {
+  width: 100%;
+  padding: 14px;
+  background: #080d1a;
+  border: 1px solid #34415b;
+  color: white;
+  border-radius: 8px;
+  margin-bottom: 18px;
+}
+
+.assistant button {
+  width: 100%;
+  padding: 15px;
+  font-size: 15px;
+}
+
+.response {
+  margin-top: 25px;
+  padding: 20px;
+  text-align: left;
+  background: #080d1a;
+  border-radius: 9px;
+  border: 1px solid #7563f5;
+}
+
+.response h3 {
+  color: #9d91ff;
+  margin-bottom: 10px;
+}
+
+/* FEATURES */
+.features {
+  text-align: center;
+  padding: 70px 8%;
+}
+
+.feature-container {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 22px;
+  margin-top: 35px;
+}
+
+.feature-card {
+  background: #111c31;
+  border: 1px solid #273552;
+  padding: 30px 22px;
+  border-radius: 13px;
+  transition: transform 0.3s;
+}
+
+.feature-card:hover {
+  transform: translateY(-7px);
+  border-color: #7563f5;
+}
+
+.feature-icon {
+  font-size: 35px;
+}
+
+.feature-card h3 {
+  margin: 15px 0 10px;
+}
+
+.feature-card p {
+  color: #aeb8cc;
+  font-size: 14px;
+}
+
+/* FOOTER */
+footer {
+  text-align: center;
+  padding: 30px;
+  color: #8792a8;
+  border-top: 1px solid #1d2b43;
+}
+
+/* MOBILE RESPONSIVENESS */
+@media (max-width: 768px) {
+  .navbar {
+    flex-wrap: wrap;
+    gap: 18px;
+  }
+
+  .nav-links {
+    order: 3;
+    width: 100%;
+    justify-content: center;
+    gap: 18px;
+  }
+
+  .nav-button {
+    padding: 10px 14px;
+  }
+
+  .hero {
+    padding: 80px 20px;
+  }
+
+  .assistant {
+    margin: 40px 15px;
+    padding: 25px 18px;
+  }
+
+  .feature-container {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* PERSONALIZATION SECTION */
+.personalization {
+  max-width: 750px;
+  margin: 70px auto;
+  padding: 40px;
+  background: #111c31;
+  border: 1px solid #273552;
+  border-radius: 16px;
+  text-align: center;
+}
+
+.personalization h2 {
+  font-size: 30px;
+  margin-bottom: 12px;
+}
+
+.personalization > p:not(.tagline) {
+  color: #aeb8cc;
+  margin-bottom: 22px;
+}
+
+.personalization input,
+.personalization select {
+  display: block;
+  width: 100%;
+  padding: 15px;
+  margin-bottom: 15px;
+  background: #080d1a;
+  border: 1px solid #34415b;
+  border-radius: 8px;
+  color: white;
+  font-size: 15px;
+}
+
+.personalization input:focus,
+.personalization select:focus {
+  outline: none;
+  border-color: #7563f5;
+}
+
+.personalized-message {
+  margin-top: 20px;
+  padding: 22px;
+  background: #080d1a;
+  border: 1px solid #7563f5;
+  border-radius: 10px;
+  text-align: left;
+}
+
+.personalized-message h3 {
+  color: #9d91ff;
+  margin-bottom: 12px;
+}
+
+.personalized-message p {
+  color: #c5ccda;
+  margin-bottom: 8px;
+}
+
+/* PERSONALIZATION MOBILE RESPONSIVENESS */
+@media (max-width: 768px) {
+  .personalization {
+    margin: 40px 15px;
+    padding: 25px 18px;
+  }
+}
+
+/* LEARNING RESOURCES SECTION */
+.resources {
+  padding: 80px 8%;
+  text-align: center;
+  background: #0c1425;
+}
+
+.resources h2 {
+  font-size: 32px;
+  margin-bottom: 12px;
+}
+
+.resources-intro {
+  color: #aeb8cc;
+  margin-bottom: 35px;
+}
+
+.resource-container {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 22px;
+  margin-top: 30px;
+}
+
+.resource-card {
+  background: #111c31;
+  border: 1px solid #273552;
+  padding: 30px 24px;
+  border-radius: 13px;
+  text-align: left;
+  transition: transform 0.3s, border-color 0.3s;
+}
+
+.resource-card:hover {
+  transform: translateY(-6px);
+  border-color: #7563f5;
+}
+
+.resource-icon {
+  font-size: 36px;
+}
+
+.resource-card h3 {
+  margin: 15px 0 12px;
+  color: #ffffff;
+}
+
+.resource-card > p {
+  color: #aeb8cc;
+  font-size: 14px;
+  margin-bottom: 20px;
+}
+
+.resource-card details {
+  border-top: 1px solid #273552;
+  padding-top: 15px;
+}
+
+.resource-card summary {
+  color: #9d91ff;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.lesson-content {
+  color: #c5ccda;
+  margin-top: 15px;
+  font-size: 14px;
+  line-height: 1.8;
+}
+
+/* MOBILE RESPONSIVENESS */
+@media (max-width: 768px) {
+  .resource-container {
+    grid-template-columns: 1fr;
+  }
+
+  .resources {
+    padding: 55px 20px;
+  }
+}
